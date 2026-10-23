@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+data/raw/*
+!data/raw/README.txt
+data/processed/*.pkl
+data/processed/*.npz
+results/metrics/*
+!results/metrics/.gitkeep
+results/figures/*
+!results/figures/.gitkeep
+checkpoints/*
+!checkpoints/.gitkeep
+app/demo_data.pkl
