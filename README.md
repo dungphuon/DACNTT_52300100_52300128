@@ -40,7 +40,7 @@ pip install -r requirements.txt
 
 ## 2. Chuẩn bị dữ liệu
 
-Đặt đủ sáu file C-MAPSS vào `data/raw/`:
+Đặt đủ sáu file C-MAPSS vào `data`:
 
 - `train_FD001.txt`
 - `test_FD001.txt`
