@@ -13,21 +13,6 @@ Các mô hình baseline gồm Random Forest, SVR, KNN, MLP và 1D-CNN. Phần Do
 
 Khuyến nghị Python 3.10 hoặc 3.11.
 
-```bash
-python -m venv .venv
-```
-
-Windows:
-
-```bash
-.venv\Scripts\activate
-```
-
-macOS/Linux:
-
-```bash
-source .venv/bin/activate
-```
 
 Cài thư viện:
 
@@ -64,7 +49,7 @@ Chạy lần lượt **01 → 02 → 03 → 04 → 05**:
 ### Lưu ý khi chạy
 
 - Các notebook được tách từ một notebook gốc theo thứ tự cell. Một số biến, hàm và đối tượng được tạo ở notebook trước rồi sử dụng ở notebook sau.
-- Vì vậy, hãy chạy năm notebook theo đúng thứ tự và trong **cùng một runtime/kernel**. Không khởi động lại runtime giữa các notebook. Nếu runtime bị reset, chạy lại từ notebook 01.
+- Vì vậy, hãy chạy năm notebook theo đúng thứ tự. Không khởi động lại runtime giữa các notebook. Nếu runtime bị reset, chạy lại từ notebook 01.
 - Chạy các cell từ trên xuống dưới. Không bỏ qua cell thiết lập hoặc cell tạo biến trung gian.
 - Notebook 05 là phần đóng gói demo và xuất kết quả; không phải bước huấn luyện Domain Adaptation mới.
 
